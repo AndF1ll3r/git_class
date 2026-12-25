@@ -1,1 +1,2 @@
 Exercício de versionamento com Git
+O git add prepara as alterações e o git commit registra a versão no histórico local.
